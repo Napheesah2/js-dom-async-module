@@ -1,0 +1,30 @@
+li{
+color: blue;
+font-size: 20px;
+margin: 3px;
+}
+h1{
+    color: blue;
+    margin: 3px;
+    text-align: center;
+    border: solid red ;
+    background-color: burlywood;
+}
+li::before{
+    content: ' ';
+    display: inline-block;
+    width: 1em;
+}
+
+li.ticked{
+    color: red;
+}
+li.ticked::before{
+    content: '✅';
+    margin-right: 3px;
+}
+label{
+    color: red;
+    font-size: 25px;
+    padding: 5px;
+}
